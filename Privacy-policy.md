@@ -1,0 +1,1 @@
+Refined LeetCode does not collect any data of any kind.
